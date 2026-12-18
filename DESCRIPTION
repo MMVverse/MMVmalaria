@@ -51,6 +51,7 @@ Imports:
     scales,
     stringr,
     survival,
+    survminer,
     tidyr,
     tidyselect,
     writexl,
